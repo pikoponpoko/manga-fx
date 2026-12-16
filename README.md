@@ -21,20 +21,20 @@
 | [Object Library](scripts/object-library/README.md) | オブジェクト保存 |
 | [Action Runner](scripts/action-runner/README.md) | アクション実行 |
 
-スクリプトは zip の `Scripts/` に入っています。入れ方は各 README を参照してください。
+スクリプトは zip の `Scripts/` に入っています。インストール手順は各 README を参照してください。
 
 ## ダウンロード
 
-[Releases](../../releases/latest) から `MangaFX-plugins-<版>.zip` をダウンロードします。
+[Releases](../../releases/latest) から `MangaFX-plugins-<バージョン>.zip` をダウンロードします。
 
 ## インストール
 
 zip を展開し、`Windows/*.aex` または `Mac/*.plugin` を After Effects の `Plug-ins` フォルダに入れて、After Effects を再起動します。
 
-- Windows: `C:\Program Files\Adobe\Adobe After Effects <版>\Support Files\Plug-ins\`
-- Mac: `/Applications/Adobe After Effects <版>/Plug-ins/`
+- Windows: `C:\Program Files\Adobe\Adobe After Effects <バージョン>\Support Files\Plug-ins\`
+- Mac: `/Applications/Adobe After Effects <バージョン>/Plug-ins/`
 
-Mac 版は署名なしのため、初回に止められたら次を実行してください。
+macOS 版はコード署名がないため、初回起動時にブロックされた場合は以下を実行してください。
 
 ```
 xattr -dr com.apple.quarantine <ファイル>.plugin
